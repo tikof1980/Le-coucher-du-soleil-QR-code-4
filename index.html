@@ -1,0 +1,119 @@
+{
+  "project_name": "Le Coucher du Soleil - QR Menu Hôtel",
+  "objective": "Créer une application web moderne avec QR code permettant aux clients d'accéder au menu de l'hôtel avec images des chambres et possibilité de commander à distance",
+  
+  "call_to_action": {
+    "text": "Bienvenue à l'Hôtel Le Coucher du Soleil 🌅. Découvrez nos chambres élégantes, profitez de nos services haut de gamme et réservez en quelques secondes. Votre confort est notre priorité. Cliquez sur une chambre ou un service pour vivre une expérience inoubliable dès maintenant.",
+    "style": "texte attractif, professionnel, chaleureux et engageant"
+  },
+
+  "features": {
+    "qr_code": {
+      "description": "Générer un QR code unique qui redirige vers l'application web du menu de l'hôtel",
+      "dynamic": true
+    },
+
+    "hotel_menu": {
+      "title": "Menu des Chambres - Le Coucher du Soleil",
+      "layout": "grid moderne avec cartes",
+      "elements": [
+        "image de la chambre",
+        "nom de la chambre",
+        "description",
+        "prix"
+      ]
+    },
+
+    "services_buttons": {
+      "description": "Boutons supplémentaires pour les services de l'hôtel",
+      "buttons": [
+        {
+          "name": "Restaurant",
+          "action": "afficher menu restaurant ou contacter WhatsApp"
+        },
+        {
+          "name": "Parking",
+          "action": "afficher informations parking"
+        },
+        {
+          "name": "Résidence meublée",
+          "action": "afficher offres de résidences meublées"
+        }
+      ]
+    },
+
+    "admin_panel": {
+      "description": "Interface simple pour le propriétaire",
+      "functions": [
+        {
+          "name": "Ajouter une chambre",
+          "type": "button",
+          "action": "ouvrir formulaire",
+          "fields": [
+            "nom de la chambre",
+            "prix",
+            "description",
+            "upload image depuis galerie"
+          ]
+        },
+        {
+          "name": "Modifier une chambre",
+          "type": "button"
+        },
+        {
+          "name": "Supprimer une chambre",
+          "type": "button"
+        }
+      ]
+    },
+
+    "image_upload": {
+      "source": "galerie utilisateur",
+      "preview": true,
+      "multiple": false
+    },
+
+    "booking": {
+      "type": "commande à distance",
+      "button_label": "Réserver maintenant",
+      "action": "ouvrir WhatsApp",
+      "whatsapp_number": "+2250708537714",
+      "message_template": "Bonjour, je souhaite réserver la chambre {nom_chambre}."
+    }
+  },
+
+  "design": {
+    "theme": "luxe, élégant, coucher de soleil",
+    "colors": [
+      "orange doux",
+      "doré",
+      "noir",
+      "blanc"
+    ],
+    "style": "moderne, responsive mobile",
+    "animations": "douces au survol"
+  },
+
+  "technical": {
+    "type": "application web",
+    "responsive": true,
+    "framework": "HTML/CSS/JS ou React",
+    "storage": "localStorage ou base de données",
+    "qr_redirect_url": "lien de l'application"
+  },
+
+  "user_flow": [
+    "Client scanne le QR code",
+    "Ouverture automatique du menu",
+    "Affichage des chambres avec images",
+    "Client clique sur une chambre",
+    "Client clique sur réserver",
+    "Redirection vers WhatsApp avec message pré-rempli"
+  ],
+
+  "extra": {
+    "language": "français",
+    "performance": "rapide et léger",
+    "seo": false
+  }
+}
